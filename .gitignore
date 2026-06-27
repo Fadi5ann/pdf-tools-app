@@ -1,0 +1,11 @@
+# Ignore python virtual environments and caches
+venv/
+**/__pycache__/
+**/*.pyc
+
+# Ignore application specific uploads and outputs
+outputs
+uploads
+
+# Ignore specific markdown file
+README.markdown

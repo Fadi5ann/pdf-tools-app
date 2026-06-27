@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PDF Power Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PDF Power Tools</div>
+
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>Tools</li>
+            <li>About</li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Every tool you need to work with PDFs and images</h1>
+        <p>Compress, merge, split and optimize your files easily.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="tools-grid">
+            <div class="tool-card" id="card-image" onclick="selectTool('image')">
+                <div class="icon">🖼️</div>
+                <h2>Compress Image</h2>
+                <p>Reduce image size while keeping good quality.</p>
+            </div>
+
+            <div class="tool-card" id="card-pdf" onclick="selectTool('pdf')">
+                <div class="icon">📄</div>
+                <h2>Compress PDF</h2>
+                <p>Reduce the size of PDF documents.</p>
+            </div>
+
+            <div class="tool-card" id="card-merge" onclick="selectTool('merge')">
+                <div class="icon">➕</div>
+                <h2>Merge PDF</h2>
+                <p>Combine multiple PDF files into one document.</p>
+            </div>
+
+            <div class="tool-card" id="card-split" onclick="selectTool('split')">
+                <div class="icon">✂️</div>
+                <h2>Split PDF</h2>
+                <p>Extract each PDF page into a separate file.</p>
+            </div>
+        </section>
+
+        <section class="workspace">
+            <h2 id="selected-tool-title">Choose a tool to start</h2>
+            <p id="tool-description">Select one of the tools above, then upload your file.</p>
+
+            <div class="upload-box" id="uploadBox">
+                <input type="file" id="fileInput" hidden>
+                <div class="upload-icon">⬆️</div>
+                <h3>Drop your file here</h3>
+                <p>or click to choose from your computer</p>
+                <span id="fileName">No file selected</span>
+            </div>
+
+            <button class="main-btn" onclick="processFile()">Start</button>
+
+            <div class="result-box" id="resultBox">
+                <p id="status"></p>
+                <a id="downloadLink">Download result</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>PDF Power Tools - Image and PDF Processing Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
